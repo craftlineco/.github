@@ -1,0 +1,14 @@
+name: Security scan
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+permissions:
+  contents: read
+jobs:
+  malware-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan for injected malware patterns
+        run: bash scripts/security/check-malware.sh
