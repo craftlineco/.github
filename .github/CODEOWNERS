@@ -1,0 +1,11 @@
+# Files used as supply-chain persistence points require owner review.
+# Replace @craftlineco/maintainers with the real GitHub team/user(s).
+/package.json                  @craftlineco/maintainers
+/package-lock.json             @craftlineco/maintainers
+/postcss.config.mjs            @craftlineco/maintainers
+/next.config.ts                @craftlineco/maintainers
+/Dockerfile                    @craftlineco/maintainers
+/.vscode/                      @craftlineco/maintainers
+/.githooks/                    @craftlineco/maintainers
+/scripts/                      @craftlineco/maintainers
+/.github/                      @craftlineco/maintainers
